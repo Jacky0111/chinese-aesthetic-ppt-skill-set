@@ -45,8 +45,6 @@ The images below are AI-generated modern design illustrations, not historical im
 </tr>
 <tr>
 <td width="33%" align="center"><a href=".agents/skills/minnan-red-brick/SKILL.md"><img src=".agents/skills/minnan-red-brick/assets/examples/01-cover.png" alt="Minnan Red Brick Architecture" width="100%"></a><br><b>Minnan Red Brick Architecture</b><br><code>minnan-red-brick</code></td>
-</tr>
-<tr>
 <td width="33%" align="center"><a href=".agents/skills/jihong-glaze/SKILL.md"><img src=".agents/skills/jihong-glaze/assets/examples/01-cover.png" alt="Jihong Glaze" width="100%"></a><br><b>Jihong Glaze</b><br><code>jihong-glaze</code></td>
 <td width="33%" align="center"><a href=".agents/skills/qianli-jiangshan/SKILL.md"><img src=".agents/skills/qianli-jiangshan/assets/examples/01-cover.png" alt="A Thousand Li of Rivers and Mountains" width="100%"></a><br><b>A Thousand Li of Rivers and Mountains</b><br><code>qianli-jiangshan</code></td>
 </tr>
