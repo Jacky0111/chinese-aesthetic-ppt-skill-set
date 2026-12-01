@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Chinese Aesthetic PPT Design Skill Set: one design language, no fixed page templates. Ceramics, architecture, cave art, 13 styles" width="100%">
+  <img src="assets/banner.png" alt="Chinese Aesthetic PPT Design Skill Set: one design language, no fixed page templates. Ceramics, architecture, cave and landscape art, 15 styles" width="100%">
 </p>
 
 <p align="center"><b>Language:</b> <a href="https://github.com/Jacky0111/zhonghua-guofeng-ppt-skills">简体中文</a> | English</p>
 
 <p align="center">
-  <a href="#styles"><img src="https://img.shields.io/badge/Browse_styles-13_Chinese_aesthetics-8C2A22?style=for-the-badge&labelColor=F3EEE6" alt="Browse styles: 13 Chinese aesthetics"></a>
+  <a href="#styles"><img src="https://img.shields.io/badge/Browse_styles-15_Chinese_aesthetics-8C2A22?style=for-the-badge&labelColor=F3EEE6" alt="Browse styles: 15 Chinese aesthetics"></a>
 </p>
 
 <p align="center">
@@ -14,9 +14,9 @@
   <a href="https://github.com/Jacky0111/chinese-aesthetic-ppt-skill-set/stargazers"><img src="https://img.shields.io/github/stars/Jacky0111/chinese-aesthetic-ppt-skill-set?style=for-the-badge&color=8C2A22" alt="GitHub stars"></a>
 </p>
 
-<p align="center">Author: Jacky0111 · Version <code>0.2.2</code> (<a href="CHANGELOG.md">changelog</a>)</p>
+<p align="center">Author: Jacky0111 · Version <code>0.3.0</code> (<a href="CHANGELOG.md">changelog</a>)</p>
 
-Color, material, texture, gloss, and spatial order drawn from Chinese ceramics, classical architecture, and cave art, translated into content-driven contemporary presentation design. Includes 13 style skills and 1 workflow for adding new styles. Example slides contain Chinese text.
+Color, material, texture, gloss, and spatial order drawn from Chinese ceramics, classical architecture, cave art, and traditional painting, translated into content-driven contemporary presentation design. Includes 15 style skills and 1 workflow for adding new styles. Example slides contain Chinese text.
 
 ## Styles
 
@@ -46,23 +46,29 @@ The images below are AI-generated modern design illustrations, not historical im
 <tr>
 <td width="33%" align="center"><a href=".agents/skills/minnan-red-brick/SKILL.md"><img src=".agents/skills/minnan-red-brick/assets/examples/01-cover.png" alt="Minnan Red Brick Architecture" width="100%"></a><br><b>Minnan Red Brick Architecture</b><br><code>minnan-red-brick</code></td>
 </tr>
+<tr>
+<td width="33%" align="center"><a href=".agents/skills/jihong-glaze/SKILL.md"><img src=".agents/skills/jihong-glaze/assets/examples/01-cover.png" alt="Jihong Glaze" width="100%"></a><br><b>Jihong Glaze</b><br><code>jihong-glaze</code></td>
+<td width="33%" align="center"><a href=".agents/skills/qianli-jiangshan/SKILL.md"><img src=".agents/skills/qianli-jiangshan/assets/examples/01-cover.png" alt="A Thousand Li of Rivers and Mountains" width="100%"></a><br><b>A Thousand Li of Rivers and Mountains</b><br><code>qianli-jiangshan</code></td>
+</tr>
 </table>
 
 | Stable ID | Style | Classification | Version |
 |---|---|---|---|
-| `ruyao-blue-slide-design` | Ruyao Sky Blue | Ceramics / Ruyao | `2.7.1` |
-| `guan-ice-crackle` | Guan Ware Ice Crackle | Ceramics / Guan ware | `0.2.2` |
-| `junyao-kiln-transformation` | Jun Ware Kiln Transformation | Ceramics / Jun ware | `0.2.2` |
-| `jianzhan-yaobian` | Jian Ware Yaobian | Ceramics / Jian ware | `2.1.1` |
-| `qianlong-enamel` | Qianlong Enamel | Ceramics / Qianlong enamel | `0.2.1` |
-| `ming-forbidden-city` | Ming Forbidden City | Architecture / Palace / Ming | `2.5.1` |
-| `tiantan-qinian` | Temple of Heaven Qinian | Architecture / Ritual / Temple of Heaven | `2.1.1` |
-| `palace-caisson` | Palace Caisson | Architecture / Palace / Caisson | `0.2.2` |
-| `tang-timber-architecture` | Tang Timber Architecture | Architecture / Timber / Tang | `2.2.1` |
-| `song-dougong` | Song-Style Dougong | Architecture / Timber / Song | `0.2.2` |
-| `huizhou-architecture` | Huizhou Architecture | Architecture / Regional / Huizhou | `0.2.2` |
-| `dunhuang-caves` | Dunhuang Caves | Art / Mural / Dunhuang | `0.2.2` |
-| `minnan-red-brick` | Minnan Red Brick Architecture | Architecture / Regional / Minnan | `0.2.2` |
+| `ruyao-blue-slide-design` | Ruyao Sky Blue | Ceramics / Ruyao | `2.8.0` |
+| `guan-ice-crackle` | Guan Ware Ice Crackle | Ceramics / Guan ware | `0.3.0` |
+| `junyao-kiln-transformation` | Jun Ware Kiln Transformation | Ceramics / Jun ware | `0.3.0` |
+| `jianzhan-yaobian` | Jian Ware Yaobian | Ceramics / Jian ware | `2.2.0` |
+| `qianlong-enamel` | Qianlong Enamel | Ceramics / Qianlong enamel | `0.3.0` |
+| `ming-forbidden-city` | Ming Forbidden City | Architecture / Palace / Ming | `2.6.0` |
+| `tiantan-qinian` | Temple of Heaven Qinian | Architecture / Ritual / Temple of Heaven | `2.2.0` |
+| `palace-caisson` | Palace Caisson | Architecture / Palace / Caisson | `0.3.0` |
+| `tang-timber-architecture` | Tang Timber Architecture | Architecture / Timber / Tang | `2.3.0` |
+| `song-dougong` | Song-Style Dougong | Architecture / Timber / Song | `0.3.0` |
+| `huizhou-architecture` | Huizhou Architecture | Architecture / Regional / Huizhou | `0.3.0` |
+| `dunhuang-caves` | Dunhuang Caves | Art / Mural / Dunhuang | `0.3.0` |
+| `minnan-red-brick` | Minnan Red Brick Architecture | Architecture / Regional / Minnan | `0.3.0` |
+| `jihong-glaze` | Jihong Glaze | Ceramics / Jihong glaze | `0.1.0` |
+| `qianli-jiangshan` | A Thousand Li of Rivers and Mountains | Art / Landscape painting / Northern Song | `0.1.0` |
 
 Workflow: `chinese-style-skill-workflow` (research, design proposal, five previews, human review, bilingual implementation).
 
@@ -101,7 +107,7 @@ The Doubao open platform takes skills as ZIP uploads. The packaging script needs
 python3 tooling/package_doubao.py ruyao-blue-slide-design
 ```
 
-Without an argument it packages all 13 style skills into `dist/doubao/` (the workflow skill is not packaged). Only the packaged copy is changed: images are scaled to 1280 px wide, display metadata is added, and size limits are checked. The Doubao specification requires skill names to be unique across the platform and both editions share the same IDs, so we suggest uploading only the [Chinese edition](https://github.com/Jacky0111/zhonghua-guofeng-ppt-skills). Uploading has not been tested.
+Without an argument it packages all 15 style skills into `dist/doubao/` (the workflow skill is not packaged). Only the packaged copy is changed: images are scaled to 1280 px wide, display metadata is added, and size limits are checked. The Doubao specification requires skill names to be unique across the platform and both editions share the same IDs, so we suggest uploading only the [Chinese edition](https://github.com/Jacky0111/zhonghua-guofeng-ppt-skills). Uploading has not been tested.
 
 ## Platform compatibility
 
@@ -120,6 +126,10 @@ Without an argument it packages all 13 style skills into `dist/doubao/` (the wor
 | DeepSeek (official guides present it as a model provider for other tools) | Not checked | Not checked | Not checked | Not checked |
 
 Skills provide design guidance; image generation and PPT file creation depend on your tool.
+
+## Default typography
+
+All skills default to a **bold Song (Ming) typeface for titles** and a **Hei (sans-serif) typeface for body and all other text**, with weights varied by hierarchy; other typefaces are used only when you ask. No font files are bundled, so rendered letterforms depend on your tool. The example images predate this rule and some differ from it. Full rules: [Design principles](DESIGN-PRINCIPLES.md).
 
 ## Multilingual output
 

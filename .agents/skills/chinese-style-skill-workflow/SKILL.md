@@ -31,7 +31,7 @@ Explore a few distinguishable directions, then recommend one with its evidence, 
 
 - palette and color hierarchy;
 - material, texture, gloss, gradients, and natural variation;
-- typographic character, hierarchy, whitespace, and reading rhythm;
+- type hierarchy, weights, whitespace, and reading rhythm (typefaces follow "Default typography" and do not change by style);
 - backgrounds, abstract textures, decorative rhythm, and their limits; explain the content need and source if retaining a figurative motif;
 - how charts, tables, timelines, cards, and illustrations adapt to information relationships;
 - how the style reaches the whole slide system while preserving readability.
@@ -42,11 +42,11 @@ Mark historical evidence separately from modern interpretation. Do not distingui
 
 Generate **exactly five separate** presentation-slide images around one theme; do not combine them into a contact sheet. The set must contain one cover, three content pages chosen to fit the theme, and one ending page. Cover and ending describe narrative roles, not fixed compositions; the three content pages should demonstrate varied content-led layouts. Use concise copy and one coherent visual language. Express the style through color, material, abstract texture, gloss, and visual rhythm. Do not transplant figurative flowers, dragons, landscapes, or other artifact motifs into slides unless the content itself needs to discuss them. Check how the visual language works across backgrounds, text zones, and components—not only in isolated decoration.
 
-Use the available `imagegen` capability. Use the `presentations` workflow only when an actual slide file is requested; do not create a PPT/PPTX during this preview stage. Store previews temporarily in `visual-previews/<stable-style-id>/` and label them as design studies, not artifacts, final templates, or assets cleared for publication.
+Use the available `imagegen` capability and state the "Default typography" requirements in each prompt. Use the `presentations` workflow only when an actual slide file is requested; do not create a PPT/PPTX during this preview stage. Store previews temporarily in `visual-previews/<stable-style-id>/` and label them as design studies, not artifacts, final templates, or assets cleared for publication.
 
 ### 4. Human review and iteration — mandatory stop
 
-Review each image for text accuracy, historical boundaries, presence of a cover and ending, layout variation across the three content pages, style identity, consistency, readability, and direct copying of figurative motifs from reference artifacts. Check contrast for body copy, small labels, and annotations over texture, glow, and highlights; add a stable text field or reduce local texture when needed. Present all five previews with a concise explanation of design choices and explicitly ask whether the user approves the direction.
+Review each image for text accuracy, typefaces (bold Song-style titles, Hei-style for all other text), historical boundaries, presence of a cover and ending, layout variation across the three content pages, style identity, consistency, readability, and direct copying of figurative motifs from reference artifacts. Check contrast for body copy, small labels, and annotations over texture, glow, and highlights; add a stable text field or reduce local texture when needed. Present all five previews with a concise explanation of design choices and explicitly ask whether the user approves the direction.
 
 - If the user requests changes, revise the proposal or affected images and present the new version; remain in preview mode.
 - If the user explicitly approves, continue to stage 5.
@@ -59,9 +59,9 @@ Review each image for text accuracy, historical boundaries, presence of a cover 
 Only after approval:
 
 1. Choose a stable machine-readable English kebab-case ID. Create Chinese and English export packages using the proven Ruyao layout: `.agents/skills/<skill-id>/SKILL.md`, `agents/openai.yaml`, and `assets/README.md`; add `assets/examples/` and `references/` only when needed.
-2. Keep `SKILL.md` concise. Define when it applies, its distinct visual language, adaptive composition rules, how to consult references, and the boundary against copying example layouts. Preserve content-led design and style consistency without template repetition. End each package's `SKILL.md` with the multilingual section for that language, unchanged: `references/multilingual-section.zh-CN.md` for the Chinese package and `references/multilingual-section.en.md` for the English one.
+2. Keep `SKILL.md` concise. Define when it applies, its distinct visual language, adaptive composition rules, how to consult references, and the boundary against copying example layouts. Preserve content-led design and style consistency without template repetition. End each package's `SKILL.md` with the default typography section followed by the multilingual section for that language, both unchanged: `references/typography-section.zh-CN.md` and `references/multilingual-section.zh-CN.md` for the Chinese package, `references/typography-section.en.md` and `references/multilingual-section.en.md` for the English one. State the default typography in `default_prompt`.
 3. Copy only reviewed and approved previews into `assets/examples/`. Record purpose, provenance/generation method, review and rights status, and usage limits. For source images, record attribution and permission. Mark unclear rights as `local-only` or `review-required`; never imply public clearance.
-4. Use paths relative to the Skill directory. Following the contribution guide, update `VERSION`, `catalog/`, classification, the README header and version tables, and `CHANGELOG.md`; when multilingual rules change, update every skill, `DESIGN-PRINCIPLES.md`, and both section files. Keep stable IDs, versions, functionality, file structure, and binary assets aligned; professionally localize prose in each language.
+4. Use paths relative to the Skill directory. Following the contribution guide, update `VERSION`, `catalog/`, classification, the README header and version tables, and `CHANGELOG.md`; when typography or multilingual rules change, update every skill, `DESIGN-PRINCIPLES.md`, and the section files. Keep stable IDs, versions, functionality, file structure, and binary assets aligned; professionally localize prose in each language.
 5. Update the installer/catalog and asset indexes as needed. Remove duplicate temporary previews after formal archival; preserve source snapshots that have a distinct comparison purpose.
 
 ### 6. Validate cloning, invocation, and release gates
@@ -74,15 +74,25 @@ Update the catalog, asset index, bilingual README, contribution docs, or release
 
 Briefly report research conclusions and uncertainties, recommended visual direction, preview location or formal package paths, review status, synchronization and validation results, and any asset or repository decisions that still block public release. Before approval, state clearly that the work remains in preview and no formal Skill has been created.
 
+## Default typography
+
+Applies to every slide this skill creates or revises (slide images and editable slides) and takes precedence over the letterforms shown in example images.
+
+- **Titles:** Song (Ming) typeface in bold, for example SimSun or Noto Serif CJK. Titles are slide titles, section titles, and the main title of cover and ending slides.
+- **Body and all other text:** Hei (Gothic sans-serif) typeface, for example SimHei or Noto Sans CJK. This covers subtitles, subheadings, body copy, data, chart labels, notes, and footers; vary the weight with hierarchy, importance, and the visual design.
+- **Image generation:** State in the prompt that titles use a bold Song-style serif and all other text uses a Hei-style sans-serif. Check the rendered letterforms; if they differ, regenerate or use editable text layers, and tell the user if neither is possible.
+- **Exceptions:** Use other typefaces only when the user explicitly asks; use calligraphy only when the user requests calligraphic elements. Express style differences through color, material, and layout, not by changing the default typefaces.
+- **Other scripts:** For scripts Song and Hei typefaces do not cover, substitute faces of similar character as described under "Multilingual output".
+
 ## Multilingual output
 
-This section takes precedence over any other statement in this skill about language, typefaces, or reading direction.
+This section takes precedence over any other statement in this skill about language or reading direction. Default typefaces are set under "Default typography"; this section only governs substitutes for other scripts.
 
 - **Instruction language is not output language:** This file is written in English; it does not set the language of the presentation.
 - **Choosing the output language automatically:** Follow the user's explicit choice. Otherwise infer it from the language and intent of the current input (slide content, request wording, context). No language is fixed, and neither the repository nor the instruction language is a default. Any language and mixed-language content are in scope.
 - **Preserve the user's wording:** Never translate, rewrite, convert between Simplified and Traditional Chinese, or transliterate supplied content on your own initiative, including names, quotations, code, numbers, and units. Translate only when explicitly asked. Supplied text must appear character for character, including punctuation, capitalization, numbers, and units: add no terminal punctuation and swap no marks; line breaks may move but must not add or remove characters. If the requested output language differs from the supplied text and translation was not mentioned, no fixed follow-up question is needed: decide the language of newly written text from the user's input and keep the supplied text as it is.
 - **Fit layout to the text:** Adjust type hierarchy, line breaks, columns, and slide count to actual text length. Do not force content in by shrinking it past legibility or clipping it.
-- **Font coverage:** Use an available font that covers the target script, with no missing or invented glyphs. Where this skill names Song-style or sans-serif character, pick a serif or sans-serif of similar character for other scripts.
+- **Font coverage:** Use an available font that covers the target script, with no missing or invented glyphs. For scripts that Song and Hei typefaces do not cover, set titles in a bold serif of similar character and all other text in a matching sans-serif.
 - **Reading direction:** For right-to-left scripts such as Arabic and Hebrew, mirror alignment, reading order, timelines, and process flow, keeping numbers, Latin words, and punctuation correct in mixed text. Use vertical setting only when the script supports it and the content calls for it.
 - **Scope:** This section governs presentation content and layout. Layout advice, including calls for short captions, does not authorize cutting or condensing the user's wording. If supplied text conflicts with checkable history or this skill's historical boundaries, point it out and change it only after the user confirms.
 - **Change the language, keep the style:** Preserve this skill's color, material, texture, gloss, depth, character, and atmosphere. Chinese text in example images is sample text: do not copy it or treat it as the default language.

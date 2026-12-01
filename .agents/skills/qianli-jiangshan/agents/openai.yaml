@@ -1,0 +1,5 @@
+interface:
+  display_name: "A Thousand Li PPT Design"
+  short_description: "Build adaptive slides with mineral hues, silk texture, and depth"
+  brand_color: "#2F746C"
+  default_prompt: "Use $qianli-jiangshan to design a content-adaptive presentation inspired by Northern Song blue-green landscape painting. Set titles in a bold Song-style serif and all other text in a Hei-style sans-serif."

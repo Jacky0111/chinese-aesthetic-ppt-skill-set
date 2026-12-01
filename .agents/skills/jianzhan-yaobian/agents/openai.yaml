@@ -2,4 +2,4 @@ interface:
   display_name: "Jian Ware Yaobian Slides"
   short_description: "Content-led slides with dark iridescent glaze language"
   brand_color: "#182A54"
-  default_prompt: "Use $jianzhan-yaobian to design content-led slides in the Jian ware Yaobian style."
+  default_prompt: "Use $jianzhan-yaobian to design content-led slides in the Jian ware Yaobian style. Set titles in a bold Song-style serif and all other text in a Hei-style sans-serif."

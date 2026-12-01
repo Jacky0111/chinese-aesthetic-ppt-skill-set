@@ -2,6 +2,20 @@
 
 Versions follow [Semantic Versioning](https://semver.org/). Interfaces may still change during 0.x. The Chinese and English repositories share one version.
 
+## [0.3.0] - 2026-12-01
+
+### Added
+
+- Added `jihong-glaze` with five approved visual examples and guidance on glaze color, material, and historical boundaries.
+- Added `qianli-jiangshan` with localized Chinese and English skills, five approved modern design examples, an asset index, and historical source boundaries.
+- A canonical "Default typography" section in all 16 skills: bold Song-style titles; Hei-style body and all other text with weights varied by hierarchy. Reflected in `default_prompt`, `DESIGN-PRINCIPLES.md`, the README, the contribution guide, and the release checklist, and checked by the validator.
+
+### Changed
+
+- Removed per-style typeface wording that conflicted with the default, including Ruyao's former Song-style body text rule; the multilingual section now only governs substitutes for other scripts.
+- README and banner updated to 15 styles.
+- Skill versions: `ruyao-blue-slide-design` `2.8.0`, `jianzhan-yaobian` `2.2.0`, `ming-forbidden-city` `2.6.0`, `tiantan-qinian` `2.2.0`, `tang-timber-architecture` `2.3.0`; `jihong-glaze` and `qianli-jiangshan` debut at `0.1.0`; all other skills and the intake workflow `0.3.0`.
+
 ## [0.2.2] - 2026-11-26
 
 ### Fixed

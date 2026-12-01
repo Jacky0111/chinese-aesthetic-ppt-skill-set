@@ -9,6 +9,7 @@ Confirm each item for every release.
 - [ ] No secrets, personal paths, private email addresses, or redundant files.
 
 ## Function
+- [ ] Every `SKILL.md` and `default_prompt` states the default typography; spot-check rendered letterforms.
 - [ ] Every `SKILL.md` has the multilingual section, consistent with `DESIGN-PRINCIPLES.md`.
 - [ ] Spot-check real generation in Chinese, a Latin-script language, a right-to-left language, and mixed-language content.
 - [ ] `python3 tooling/package_doubao.py` passes for every style skill; spot-check small text in the downscaled images.

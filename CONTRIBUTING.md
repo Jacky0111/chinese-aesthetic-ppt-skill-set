@@ -21,6 +21,10 @@ Classification is recorded in `catalog/styles.json` and `catalog/workflows.json`
 
 Use relative asset paths, never personal directories. The asset index must record purpose, provenance/generation method, review status, and rights status. Examples inform a visual language; they do not define templates. Workflow Skills should reuse the style process above and retain the mandatory human-review gate.
 
+## Default typography
+
+Every `SKILL.md` keeps the canonical "Default typography" section (bold Song-style titles, Hei-style for all other text) before "Multilingual output", and `default_prompt` states it too. When changing it, update all skills, `DESIGN-PRINCIPLES.md`, and the workflow's `references/typography-section.*.md`; `tooling/validate.py` checks this.
+
 ## Multilingual output
 
 Every `SKILL.md` must keep the same "Multilingual output" section as the existing skills; the repository language must never limit output language. When changing it, update all skills and `DESIGN-PRINCIPLES.md`.

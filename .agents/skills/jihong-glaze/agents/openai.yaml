@@ -1,0 +1,5 @@
+interface:
+  display_name: "Jihong Glaze Presentation Design"
+  short_description: "Content-led slides with deep, luminous red glaze"
+  brand_color: "#761E24"
+  default_prompt: "Use $jihong-glaze to design content-led slides with deep red, dark red, warm white, and a softly layered glaze quality. Set titles in a bold Song-style serif and all other text in a Hei-style sans-serif."
